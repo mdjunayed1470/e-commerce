@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best ecommerce website for buying electronics, fashion, and more." />
+  <meta name="keywords" content="ecommerce, online shopping, electronics, fashion, buy online" />
+  <meta name="author" content="Mohammad Junayed" />
+  <title>Register</title>
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- css link up -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+
+<body>
+  <!-- nav bar start here -->
+  <nav>
+    <!-- upper nav -->
+    <ul class="upper_nav flex flex-space-around">
+      <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+      <li class="nav_list">
+        <a href="register.html" class="nav_link">Register</a>
+      </li>
+      <li class="nav_list">
+        <a href="login.html" class="nav_link">Login</a>
+      </li>
+      <li class="nav_list"><a href="index.html" id="logout" class="nav_link">Logout</a></li>
+      <li class="nav_list">
+        <a href="contact.html" class="nav_link">Contact</a>
+      </li>
+      <li class="nav_list">
+        <a href="profile.html" class="nav_link">
+          <img src="./images/profile.jpg" alt="profile" class="profile_img" />
+        </a>
+      </li>
+    </ul>
+    <!-- lower nav -->
+    <ul class="lower_nav flex align_center flex-space-around">
+      <li class="nav_list">
+        <a href="index.html" class="nav__brand nav__link">Junayed Express</a>
+      </li>
+      <li class="search-box nav_list">
+        <input type="text" placeholder="Search in Junayed Express" /><i class="fa-solid fa-cart-shopping"></i>
+      </li>
+    </ul>
+  </nav>
+  <!-- nav bar ends here -->
+
+  <!-- register section start here -->
+  <main class="registration_main">
+    <div id="register">
+      <div class="register_title">
+        <p>User Registration</p>
+      </div>
+
+      <div class="registration_form">
+        <form action="junaydsaim598@gmail.com" method="post">
+          <label for="name">Name :</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email :</label>  
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="password">Password :</label>
+          <input type="password" id="password" name="password" autocomplete="password" required>
+
+          <label for="about_me">About Me :</label>
+          <textarea id="about_me" name="about_me" autocomplete="about_me" required></textarea>
+
+          <div class="register_btn">
+            <button>Register</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <!-- register section ends here -->
+  <!-- footer section start heere -->
+  <footer>
+    <p>&copy; 2025 E-commerce Website made by Junayed</p>
+  </footer>
+  <!-- footer section ends heere -->
+
+  
+    <!-- js -->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

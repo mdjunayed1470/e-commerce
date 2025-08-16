@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Best ecommerce website for buying electronics, fashion, and more."
+    />
+    <meta
+      name="keywords"
+      content="ecommerce, online shopping, electronics, fashion, buy online"
+    />
+    <meta name="author" content="Mohammad Junayed" />
+    <title>Contact Us</title>
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- css link up -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- nav bar start here -->
+    <nav>
+      <!-- upper nav -->
+      <ul class="upper_nav flex flex-space-around">
+        <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+        <li class="nav_list">
+          <a href="register.html" class="nav_link">Register</a>
+        </li>
+        <li class="nav_list">
+          <a href="login.html" class="nav_link">Login</a>
+        </li>
+        <li class="nav_list">
+          <a href="index.html" id="logout" class="nav_link">Logout</a>
+        </li>
+        <li class="nav_list">
+          <a href="contact.html" class="nav_link">Contact</a>
+        </li>
+        <li class="nav_list">
+          <a href="profile.html" class="nav_link">
+            <img src="./images/profile.jpg" alt="profile" class="profile_img" />
+          </a>
+        </li>
+      </ul>
+      <!-- lower nav -->
+      <ul class="lower_nav flex align_center flex-space-around">
+        <li class="nav_list">
+          <a href="index.html" class="nav__brand nav__link">Junayed Express</a>
+        </li>
+        <li class="search-box nav_list">
+          <input type="text" placeholder="Search in Junayed Express" /><i
+            class="fa-solid fa-cart-shopping"
+          ></i>
+        </li>
+      </ul>
+    </nav>
+    <!-- nav bar ends here -->
+
+    <!-- main content start here -->
+     <section id="main_contanct">
+      <div class="contact_title">
+        <p>Contact Us</p>
+      </div>
+     
+
+      <div class="contact_content flex flex-space-around">
+         <div class="contact_form flex_column" >
+        <form action=" ">
+         <div class="contact_inputs">
+           <label for="name">Name :</label>
+          <input type="text" id="name" placeholder="Your Name" required />
+         </div>
+
+         <div class="contact_inputs">
+           <label for="email">Email :</label>
+           <input type="email" id="email" placeholder="Your Email" required />
+         </div>
+
+         <div class="contact_inputs">
+           <label for="message">Message :</label>
+           <textarea id="message" placeholder="Your Message" required></textarea>
+         </div>
+
+         <div class="contact_btn flex-space-around">
+          <button class="contact_button">Send</button>
+         </div>
+       </form>
+     </div>
+
+      <div class="contact_location">
+        <div class="location1">
+          <h5>Address :</h5>
+          <address>Gazipur,konabari <br> 202020,konabari,Gazipur</address>
+        </div>
+        <div class="location2">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4109.814810881613!2d90.31883751137848!3d24.005244678407628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755dd03db8032d9%3A0xbd8f8c6da657e554!2z4KaV4KeL4Kao4Ka-4Kas4Ka-4Kec4KeAIOCmpeCmvuCmqOCmviAtIOCmqOCmv-CmsOCnjeCmp-CmvuCmsOCmv-CmpCDgppzgpq7gpr8!5e1!3m2!1sen!2sbd!4v1753378827299!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      </div>
+     </section>
+    <!-- main content ends here -->
+
+    <!-- footer section start heere -->
+    <footer>
+      <p>&copy; 2025 E-commerce Website made by Junayed</p>
+    </footer>
+    <!-- footer section ends heere -->
+
+    <!-- js -->
+    <script src="./js/index.js"></script>
+  </body>
+</html>

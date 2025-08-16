@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best ecommerce website for buying electronics, fashion, and more." />
+  <meta name="keywords" content="ecommerce, online shopping, electronics, fashion, buy online" />
+  <meta name="author" content="Mohammad Junayed" />
+  <title>Junayed Express</title>
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- css link up -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+
+<body>
+  <!-- nav bar start here -->
+  <nav>
+    <!-- upper nav -->
+    <ul class="upper_nav flex flex-space-around">
+      <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+      <li class="nav_list">
+        <a href="register.html" class="nav_link">Register</a>
+      </li>
+      <li class="nav_list">
+        <a href="login.html" class="nav_link">Login</a>
+      </li>
+      <li class="nav_list">
+        <a href="index.html" class="nav_link" id="logout">Logout</a>
+      </li>
+      <li class="nav_list">
+        <a href="contact.html" class="nav_link">Contact</a>
+      </li>
+      <li class="nav_list">
+        <a href="profile.html" class="nav_link">
+          <img src="./images/profile.jpg" alt="profile" class="profile_img" />
+        </a>
+      </li>
+    </ul>
+    <!-- lower nav -->
+    <ul class="lower_nav flex align_center flex-space-around">
+      <li class="nav_list">
+        <a href="index.html" class="nav__brand nav__link">Junayed Express</a>
+      </li>
+      <li class="search-box nav_list">
+        <input type="text" placeholder="Search in Junayed Express" /><i class="fa-solid fa-cart-shopping"></i>
+      </li>
+    </ul>
+  </nav>
+  <!-- nav bar ends here -->
+  <!-- banner section start -->
+  <section id="banner">
+    <marquee class="banner_marquee" direction="left">
+      <h1 class="banner_title">Welcome to Junayed Express</h1>
+    </marquee>
+    <div class="banner_content">
+      <h1 class="banner_discount">50% Discount</h1>
+      <p class="banner-detail">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, vitae,
+        architecto, perferendis aliquam molestias debitis aperiam veniam
+        officiis officia atque minima vel ex repudiandae sequi soluta laborum?
+        Non iste error tenetur perspiciatis assumenda sit <br />
+        fuga, ad nisi cum saepe dolores quo esse reprehenderit facilis vel a!
+        Doloremque nihil quae voluptatibus.
+      </p>
+      <div class="banner_btn">
+        <button onclick="message()">Buy Now</button>
+      </div>
+    </div>
+  </section>
+  <!-- banner section ends -->
+
+  <!-- product section start here -->
+  <section id="product">
+    <div class="search_icon">
+      <input type="text" placeholder="Search for products..." class="search_product" />
+      <button class="filter_button">Filter</button>
+    </div>
+    <div class="products">
+      <div class="product_item">
+        <img src="./images/product_1.png.jpg" alt="product image" class="product_image" />
+        <h2>Shirt</h2>
+        <p class="product_price">$99.99</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_2.png.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$55.99</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_3.png.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$44.99</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_4.png.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$29.99</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_5.png.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$45.49</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_6.png.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$22.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_7.jpg" alt="product image" class="product_image" />
+        <h2>T-Shirt</h2>
+        <p class="product_price">$22.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_8.png.jpg" alt="product image" class="product_image" />
+        <h2>Tea Cup</h2>
+        <p class="product_price">$30.49</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_9.jpg" alt="product image" class="product_image" />
+        <h2>Purse Bag</h2>
+        <p class="product_price">$80.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_10.png" alt="product image" class="product_image" />
+        <h2>Water Bottle</h2>
+        <p class="product_price">$12.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_11.jpg" alt="product image" class="product_image" />
+        <h2>Sun Glass</h2>
+        <p class="product_price">$33.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_12.png" alt="product image" class="product_image" />
+        <h2>DSLR Camera</h2>
+        <p class="product_price">$112.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_13.png" alt="product image" class="product_image" />
+        <h2>Watch</h2>
+        <p class="product_price">$66.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_14.png" alt="product image" class="product_image" />
+        <h2>Headphone</h2>
+        <p class="product_price">$88.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_15.jpg" alt="product image" class="product_image" />
+        <h2>School Bag</h2>
+        <p class="product_price">$60.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+      <div class="product_item">
+        <img src="./images/product_16.png" alt="product image" class="product_image" />
+        <h2>Shoes</h2>
+        <p class="product_price">$50.39</p>
+        <button class="add_to_cart">
+          Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- product section ends here -->
+  <!-- inspired section start heere -->
+  <section id="inspired">
+    <div class="inspired_head_title">
+      <h2>Inspired by Junayed Express</h2>
+    </div>
+
+    <div class="inspired_card">
+      <div class="inspired_card_1">
+        <div class="overlay-container">
+          <div class="overlay">
+            <a href="https://www.facebook.com/profile.php?id=61574818947386"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/junayed_md63868"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/junayed23099/"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <p>Mohammad Junayed</p>
+      </div>
+      <div class="inspired_card_2">
+        <div class="overlay-container2">
+          <div class="overlay2">
+            <a href="https://www.facebook.com/profile.php?id=61574818947386"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/junayed_md63868"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/junayed23099/"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <p>Mohammad Junayed</p>
+      </div>
+    </div>
+  </section>
+  <!-- inspired section ends heere -->
+  <!-- footer section starts here -->
+  <footer>
+    <p>&copy; 2025 E-commerce Website made by Junayed</p>
+  </footer>
+  <!-- footer section ends here -->
+
+
+  <!-- js -->
+  <script src="./js/index.js"></script>
+</body>
+
+</html>

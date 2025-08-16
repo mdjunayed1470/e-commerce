@@ -1,0 +1,122 @@
+/* Mobile (small devices, 0 - 480px) */
+@media (max-width: 480px) {
+  /* mobile styles */
+
+  /* header part start here */
+  nav {
+    position: static;
+    z-index: 999;
+  }
+
+  .upper_nav {
+    background: rgb(115, 212, 250);
+    padding: 1rem 1rem;
+    flex-direction: column-reverse;
+  }
+  .nav_list {
+    font-size: 1.2rem;
+    padding: 1rem 0.5rem;
+  }
+  .profile_img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .lower_nav {
+    padding: 0rem 1rem;
+  }
+  .lower_nav input[type="text"] {
+    padding: 0.4rem 0.3rem;
+    border-radius: 3px;
+    border: none;
+    font-size: 1rem;
+  }
+  .search-box::before {
+    right: 15%;
+    font-size: 0.6rem;
+    top: 51%;
+    border: 1px solid #fff;
+    transform: translateY(-51%);
+    background: rgb(0, 147, 39, 1);
+  }
+  .lower_nav i {
+    font-size: 1rem;
+  }
+
+  .banner_marquee {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+  .banner_discount {
+    font-size: 1.7rem;
+    font-weight: 200;
+    margin-bottom: 1rem;
+  }
+  .banner-detail {
+    width: 97%;
+    font-size: 0.7rem;
+  }
+  .banner_btn button {
+    padding: 0.7rem 2rem;
+    font-size: 0.8rem;
+  }
+
+  .search_icon input[type="text"] {
+    width: 85%;
+    padding: 0.5rem;
+    font-size: 1rem;
+  }
+  .filter_button {
+    margin-top: 10px;
+  }
+  /* header part ends here */
+  /* inspired section start here */
+  .inspired_card_1,
+  .inspired_card_2 {
+    font-size: 1rem;
+  }
+
+  .inspired_head_title h2::after {
+    content: " ";
+    width: 94%;
+}
+  /* inspired section ends here */
+
+  /*  register section start here */
+  .register_title {
+    font-size: 1.7rem;
+  }
+  /*  register section ends here */
+
+  /* login section start */
+  .login_title {
+    font-size: 1.5rem;
+}
+.form-container {
+    width: 100%;
+    margin: 20px auto;
+    padding: 7px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+  /* login section ends */
+}
+/* Mobile (portrait & landscape, 481px - 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  /* large mobile styles */
+}
+
+/* Tablet (portrait, 768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  /* tablet styles */
+}
+
+/* Tablet/Laptop (landscape, 992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  /* small desktop styles */
+}
+
+/* Desktop and larger (1200px and up) */
+@media (min-width: 1200px) {
+  /* desktop styles */
+}
